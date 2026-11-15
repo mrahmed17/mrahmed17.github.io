@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account & Data Deletion Request - Smart Lenden</title>
+    <style>
+        :root {
+            --primary-color: #1E3A8A;
+            --danger-color: #DC2626;
+            --text-color: #334155;
+            --bg-color: #F8FAFC;
+            --card-bg: #FFFFFF;
+            --border-color: #E2E8F0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 24px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+            border: 1px solid var(--border-color);
+        }
+        h1 {
+            color: var(--primary-color);
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+        .effective-date {
+            color: #64748B;
+            font-size: 14px;
+            margin-bottom: 24px;
+        }
+        h2 {
+            color: var(--primary-color);
+            font-size: 20px;
+            margin-top: 32px;
+            margin-bottom: 12px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 6px;
+        }
+        p, ul, ol {
+            margin-bottom: 16px;
+        }
+        ul, ol {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        a {
+            color: var(--primary-color);
+            text-decoration: underline;
+        }
+        .notice-box {
+            background-color: #FEF2F2;
+            border: 1px solid #FECACA;
+            border-left: 4px solid var(--danger-color);
+            padding: 16px;
+            border-radius: 8px;
+            margin: 20px 0;
+            color: #991B1B;
+        }
+        .step-box {
+            background-color: #F1F5F9;
+            border: 1px solid var(--border-color);
+            padding: 18px;
+            border-radius: 8px;
+            margin-bottom: 16px;
+        }
+        .contact-box {
+            background-color: #EFF6FF;
+            border: 1px solid #BFDBFE;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 24px;
+        }
+        .btn-email {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: #FFFFFF !important;
+            padding: 12px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 8px;
+        }
+        .btn-email:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Account & Data Deletion Request</h1>
+        <div class="effective-date">App: <strong>Smart Lenden</strong> (Package: <code>com.mrahmed.smart_lenden</code>) | Developer: <strong>MD RAJU AHMED</strong></div>
+
+        <p>In compliance with Google Play Store policies and our commitment to user privacy, users of <strong>Smart Lenden</strong> have full control over their personal and business data. You can delete your account and all associated cloud data at any time.</p>
+
+        <div class="notice-box">
+            <strong>Warning:</strong> Deleting your account is permanent and irreversible. All cloud-synced financial records, customer details, and transaction history associated with your account will be permanently erased.
+        </div>
+
+        <h2>Method 1: Direct In-App Account Deletion (Instant)</h2>
+        <div class="step-box">
+            <p>If you have access to the Smart Lenden mobile application:</p>
+            <ol>
+                <li>Open the <strong>Smart Lenden</strong> app on your Android device.</li>
+                <li>Navigate to the <strong>প্রোফাইল (Profile)</strong> screen from the top or navigation drawer.</li>
+                <li>Scroll down and tap <strong>অ্যাকাউন্ট মুছুন (Delete Account)</strong>.</li>
+                <li>Review the confirmation dialog and tap <strong>মুছে ফেলুন (Confirm Deletion)</strong>.</li>
+            </ol>
+            <p>Your authentication identity and cloud records are immediately deleted from our Firebase database.</p>
+        </div>
+
+        <h2>Method 2: External Deletion Request (Without App Access)</h2>
+        <div class="step-box">
+            <p>If you have already uninstalled the application or cannot access your device, you can submit a manual deletion request by sending an email from your registered email address:</p>
+            <p><strong>To:</strong> <a href="mailto:tamimahmedraju@gmail.com?subject=Smart%20Lenden%20Account%20Deletion%20Request">tamimahmedraju@gmail.com</a></p>
+            <p><strong>Subject:</strong> <code>Smart Lenden Account Deletion Request</code></p>
+            <p><strong>Please include:</strong></p>
+            <ul>
+                <li>The email address linked to your Smart Lenden account (or used for Google Sign-In).</li>
+                <li>A brief statement requesting permanent account and data deletion.</li>
+            </ul>
+            <a class="btn-email" href="mailto:tamimahmedraju@gmail.com?subject=Smart%20Lenden%20Account%20Deletion%20Request&body=Hello%2C%0A%0APlease%20permanently%20delete%20my%20Smart%20Lenden%20account%20and%20all%20associated%20data.%0A%0ARegistered%20Email%20Address%3A%20%0A%0AThank%20you.">Request Deletion via Email</a>
+        </div>
+
+        <h2>What Data Is Deleted</h2>
+        <p>Upon receiving and verifying your request, we permanently delete the following data:</p>
+        <ul>
+            <li><strong>Authentication Records:</strong> Your Firebase Auth profile, user UID, display name, email, and authentication tokens.</li>
+            <li><strong>Cloud Ledger & Business Data:</strong> All customer records, supplier lists, transaction history, categories, products, and inventory records stored under your User ID in Google Cloud Firestore.</li>
+            <li><strong>Notification Identifiers:</strong> Your Firebase Cloud Messaging (FCM) push notification tokens.</li>
+        </ul>
+
+        <h2>What Data May Be Retained & Retention Period</h2>
+        <ul>
+            <li><strong>Cloud Data Retention:</strong> Zero days once deletion is executed. No personal financial or account data is retained on our cloud servers.</li>
+            <li><strong>Local Device Data:</strong> Data cached locally on your device in SQLite (`lenden.db`) remains on your physical device until you clear the app cache/data or uninstall the app.</li>
+            <li><strong>Processing Timeline:</strong> In-app deletions take effect immediately. Web/Email requests are processed within <strong>30 days</strong> of receiving and verifying the request.</li>
+        </ul>
+
+        <h2>Contact Information</h2>
+        <div class="contact-box">
+            <p>For any inquiries regarding data protection or the deletion process, please contact:</p>
+            <p><strong>Developer:</strong> MD RAJU AHMED<br>
+            <strong>Application:</strong> Smart Lenden (<code>com.mrahmed.smart_lenden</code>)<br>
+            <strong>Email:</strong> <a href="mailto:tamimahmedraju@gmail.com">tamimahmedraju@gmail.com</a><br>
+            <strong>Developer Website:</strong> <a href="https://mrahmed17.github.io" target="_blank">https://mrahmed17.github.io</a></p>
+        </div>
+    </div>
+</body>
+</html>
+
