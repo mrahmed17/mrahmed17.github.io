@@ -102,7 +102,7 @@
 <body>
     <div class="container">
         <h1>Account & Data Deletion Request</h1>
-        <div class="effective-date">App: <strong>Smart Lenden</strong> (Package: <code>com.mrahmed.smart_lenden</code>) | Developer: <strong>MD RAJU AHMED</strong></div>
+        <div class="effective-date">Effective Date: <strong>December 11, 2026</strong> | App: <strong>Smart Lenden</strong> (Package: <code>com.mrahmed.smart_lenden</code>) | Developer: <strong>MD RAJU AHMED</strong></div>
 
         <p>In compliance with Google Play Store policies and our commitment to user privacy, users of <strong>Smart Lenden</strong> have full control over their personal and business data. You can delete your account and all associated cloud data at any time.</p>
 
@@ -115,9 +115,9 @@
             <p>If you have access to the Smart Lenden mobile application:</p>
             <ol>
                 <li>Open the <strong>Smart Lenden</strong> app on your Android device.</li>
-                <li>Navigate to the <strong>প্রোফাইল (Profile)</strong> screen from the top or navigation drawer.</li>
-                <li>Scroll down and tap <strong>অ্যাকাউন্ট মুছুন (Delete Account)</strong>.</li>
-                <li>Review the confirmation dialog and tap <strong>মুছে ফেলুন (Confirm Deletion)</strong>.</li>
+                <li>Go to <strong>Settings</strong> and scroll down to the <strong>Danger Zone</strong> section.</li>
+                <li>Tap <strong>অ্যাকাউন্ট মুছুন (Delete Account)</strong>.</li>
+                <li>Tick the confirmation checkbox, re-enter your password (or re-authenticate with Google), and confirm the final dialog.</li>
             </ol>
             <p>Your authentication identity and cloud records are immediately deleted from our Firebase database.</p>
         </div>
@@ -125,27 +125,29 @@
         <h2>Method 2: External Deletion Request (Without App Access)</h2>
         <div class="step-box">
             <p>If you have already uninstalled the application or cannot access your device, you can submit a manual deletion request by sending an email from your registered email address:</p>
-            <p><strong>To:</strong> <a href="mailto:mrahmed1796@gmail.com?subject=Smart%20Lenden%20Account%20Deletion%20Request">mrahmed1796@gmail.com</a></p>
+            <p><strong>To:</strong> <a href="mailto:smartlenden.support@gmail.com?subject=Smart%20Lenden%20Account%20Deletion%20Request">smartlenden.support@gmail.com</a></p>
             <p><strong>Subject:</strong> <code>Smart Lenden Account Deletion Request</code></p>
             <p><strong>Please include:</strong></p>
             <ul>
-                <li>The email address linked to your Smart Lenden account (or used for Google Sign-In).</li>
+                <li>The email address linked to your Smart Lenden account (or used for Google Sign-In), or the phone number used for phone-number login.</li>
                 <li>A brief statement requesting permanent account and data deletion.</li>
             </ul>
-            <a class="btn-email" href="mailto:mrahmed1796@gmail.com?subject=Smart%20Lenden%20Account%20Deletion%20Request&body=Hello%2C%0A%0APlease%20permanently%20delete%20my%20Smart%20Lenden%20account%20and%20all%20associated%20data.%0A%0ARegistered%20Email%20Address%3A%20%0A%0AThank%20you.">Request Deletion via Email</a>
+            <a class="btn-email" href="mailto:smartlenden.support@gmail.com?subject=Smart%20Lenden%20Account%20Deletion%20Request&body=Hello%2C%0A%0APlease%20permanently%20delete%20my%20Smart%20Lenden%20account%20and%20all%20associated%20data.%0A%0ARegistered%20Email%20Address%3A%20%0A%0AThank%20you.">Request Deletion via Email</a>
         </div>
 
         <h2>What Data Is Deleted</h2>
         <p>Upon receiving and verifying your request, we permanently delete the following data:</p>
         <ul>
             <li><strong>Authentication Records:</strong> Your Firebase Auth profile, user UID, display name, email, and authentication tokens.</li>
-            <li><strong>Cloud Ledger & Business Data:</strong> All customer records, supplier lists, transaction history, categories, products, and inventory records stored under your User ID in Google Cloud Firestore.</li>
-            <li><strong>Notification Identifiers:</strong> Your Firebase Cloud Messaging (FCM) push notification tokens.</li>
+            <li><strong>Cloud Ledger & Business Data:</strong> All businesses, customer records, supplier lists, transaction history, categories, products, and inventory records stored under your User ID in Google Cloud Firestore, plus the customer/supplier mirror in Firebase Realtime Database.</li>
+            <li><strong>Phone Index & Device Registry:</strong> Your phone-number index entry and the hashed device identifiers registered to your account.</li>
+            <li><strong>Gold / Purchase Records:</strong> Your central Gold and message-package purchase records, including plan, amount, payment method, transaction ID and sender phone number.</li>
         </ul>
 
         <h2>What Data May Be Retained & Retention Period</h2>
         <ul>
-            <li><strong>Cloud Data Retention:</strong> Zero days once deletion is executed. No personal financial or account data is retained on our cloud servers.</li>
+            <li><strong>Cloud Data Retention:</strong> Zero days once deletion is executed. No personal financial or account data is retained on our cloud servers, except support tickets and administrative audit-log entries, which may be retained for support, security and legal purposes.</li>
+            <li><strong>Other Devices:</strong> Copies of your data stored locally on other devices signed in to the account remain on those devices until the App data is cleared or the App is uninstalled there.</li>
             <li><strong>Local Device Data:</strong> Data cached locally on your device in SQLite (`lenden.db`) remains on your physical device until you clear the app cache/data or uninstall the app.</li>
             <li><strong>Processing Timeline:</strong> In-app deletions take effect immediately. Web/Email requests are processed within <strong>30 days</strong> of receiving and verifying the request.</li>
         </ul>
@@ -155,7 +157,7 @@
             <p>For any inquiries regarding data protection or the deletion process, please contact:</p>
             <p><strong>Developer:</strong> MD RAJU AHMED<br>
             <strong>Application:</strong> Smart Lenden (<code>com.mrahmed.smart_lenden</code>)<br>
-            <strong>Email:</strong> <a href="mailto:mrahmed1796@gmail.com">mrahmed1796@gmail.com</a><br>
+            <strong>Email:</strong> <a href="mailto:smartlenden.support@gmail.com">smartlenden.support@gmail.com</a><br>
             <strong>Developer Website:</strong> <a href="https://mrahmed17.github.io" target="_blank">https://mrahmed17.github.io</a></p>
         </div>
     </div>
