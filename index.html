@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Lenden — ডিজিটাল খাতা | দোকানের হিসাব এখন সহজ</title>
+<meta name="description" content="Smart Lenden ডিজিটাল খাতা — কাস্টমার বাকি, বিক্রি-ক্রয়, স্টক, রিপোর্ট ও ব্যাকআপ। ইন্টারনেট ছাড়াও হিসাব চলবে। বাংলাদেশের দোকানদারদের জন্য তৈরি।">
+<meta property="og:title" content="Smart Lenden — ডিজিটাল খাতা">
+<meta property="og:description" content="দোকানের হিসাব এখন সহজ। বাকি, বিক্রি, স্টক, রিপোর্ট — ইন্টারনেট ছাড়াও।">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mrahmed17.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23065f46'/%3E%3Ctext x='50' y='72' font-size='62' text-anchor='middle' fill='%23fbbf24' font-weight='bold'%3E%E0%A7%B3%3C/text%3E%3C/svg%3E">
+<style>
+:root{--green:#065f46;--green2:#059669;--gold:#d97706;--gold2:#fbbf24;--ink:#111827;--muted:#4b5563;--bg:#f8fafc;--card:#ffffff;--line:#e5e7eb}
+@media(prefers-color-scheme:dark){:root{--ink:#f9fafb;--muted:#d1d5db;--bg:#0b1220;--card:#111827;--line:#1f2937}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Bengali",sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+a{color:var(--green2);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:1.15rem;color:var(--ink)}
+.logo{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--green),var(--green2));display:grid;place-items:center;color:var(--gold2);font-size:26px;font-weight:900;box-shadow:0 8px 20px rgba(6,95,70,.35)}
+.nav nav{display:flex;gap:20px;flex-wrap:wrap;font-weight:600}
+.hero{padding:72px 0 56px;background:radial-gradient(700px 380px at 85% -10%,rgba(251,191,36,.28),transparent 60%),radial-gradient(800px 420px at 0% 0%,rgba(5,150,105,.22),transparent 55%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.badge{display:inline-block;background:rgba(217,119,6,.14);color:var(--gold);border:1px solid rgba(217,119,6,.4);padding:5px 14px;border-radius:999px;font-weight:700;font-size:.9rem;margin-bottom:18px}
+h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.2;letter-spacing:-.01em}
+h1 .hl{color:var(--green2)} h1 .gold{color:var(--gold)}
+.lead{margin:18px 0 26px;font-size:1.14rem;color:var(--muted);max-width:34em}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 26px;border-radius:14px;font-weight:800;font-size:1rem}
+.btn-primary{background:linear-gradient(135deg,var(--green),var(--green2));color:#fff;box-shadow:0 10px 24px rgba(6,95,70,.35)}
+.btn-primary:hover{text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{border:2px solid var(--line);color:var(--ink);background:var(--card)}
+.note{margin-top:16px;color:var(--muted);font-size:.95rem}
+.phone{justify-self:center;width:min(300px,88vw);background:var(--card);border:1px solid var(--line);border-radius:36px;padding:18px;box-shadow:0 30px 60px rgba(0,0,0,.18);transform:rotate(2deg)}
+.phone .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.phone .shop{font-weight:800}
+.pill{background:rgba(5,150,105,.14);color:var(--green2);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:700}
+.balance{background:linear-gradient(135deg,var(--green),#047857);color:#fff;border-radius:20px;padding:18px;margin-bottom:14px}
+.balance small{opacity:.85}.balance b{display:block;font-size:1.9rem;line-height:1.2}
+.row{display:flex;justify-content:space-between;align-items:center;padding:11px 4px;border-bottom:1px solid var(--line);font-size:.96rem}
+.row:last-child{border-bottom:0}.plus{color:var(--green2);font-weight:800}.minus{color:#dc2626;font-weight:800}.due{color:var(--gold);font-weight:800}
+section{padding:56px 0}
+h2{font-size:clamp(1.6rem,3.4vw,2.2rem);margin-bottom:10px}
+.sub{color:var(--muted);max-width:44em;margin-bottom:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(0,0,0,.10)}
+.icon{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;font-size:25px;margin-bottom:14px}
+.i1{background:rgba(5,150,105,.15)}.i2{background:rgba(217,119,6,.16)}.i3{background:rgba(37,99,235,.14)}.i4{background:rgba(220,38,38,.12)}.i5{background:rgba(124,58,237,.14)}.i6{background:rgba(8,145,178,.14)}
+.card h3{margin-bottom:6px;font-size:1.12rem}.card p{color:var(--muted);font-size:.98rem}
+.gold-band{background:linear-gradient(135deg,#451a03,#92400e 55%,#b45309);color:#fff;border-radius:28px;padding:40px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
+.gold-band h2{color:var(--gold2)}.gold-band p{color:#fde68a}
+.gold-band ul{list-style:none;display:grid;gap:10px;font-weight:600}
+.gold-band li::before{content:"✓ ";color:var(--gold2);font-weight:900}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--green);color:#fff;font-weight:900;margin-bottom:12px}
+.step p{color:var(--muted)}
+.support{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:40px;text-align:center}
+footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--muted);font-size:.95rem}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.foot nav{display:flex;gap:18px;flex-wrap:wrap}
+@media(max-width:820px){.hero-grid,.gold-band{grid-template-columns:1fr}.phone{transform:none}.hero{padding:48px 0 40px}section{padding:42px 0}}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:2px;border-radius:6px}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="/"><span class="logo" aria-hidden="true">৳</span>Smart Lenden</a>
+<nav aria-label="প্রধান মেনু">
+<a href="#features">ফিচার</a><a href="#gold">Gold</a><a href="#how">কীভাবে কাজ করে</a><a href="#support">সাপোর্ট</a>
+</nav></div></header>
+
+<main>
+<div class="hero"><div class="wrap hero-grid">
+<div>
+<span class="badge">Google Play-তে Closed Testing চলছে</span>
+<h1>দোকানের হিসাব,<br><span class="hl">ডিজিটাল খাতায়</span> —<br>সহজ ও <span class="gold">নির্ভুল</span></h1>
+<p class="lead">কাস্টমারের বাকি, বিক্রি-ক্রয়, স্টক আর রিপোর্ট — সব এক অ্যাপে। ইন্টারনেট না থাকলেও হিসাব থামবে না, পরে নিজে নিজেই সেভ হয়ে যাবে। কাগজের খাতার ঝামেলা শেষ।</p>
+<div class="cta">
+<a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.mrahmed.smart_lenden">Google Play-তে দেখুন</a>
+<a class="btn btn-ghost" href="#features">ফিচারগুলো দেখুন</a>
+</div>
+<p class="note">বর্তমানে সীমিত ব্যবহারকারীদের নিয়ে পরীক্ষা (closed testing) চলছে — সবার জন্য শীঘ্রই আসছে।</p>
+</div>
+<div class="phone" role="img" aria-label="Smart Lenden অ্যাপের হিসাবের উদাহরণ">
+<div class="top"><span class="shop">আমার দোকান</span><span class="pill">অফলাইনেও চলছে</span></div>
+<div class="balance"><small>আজকের ক্যাশ বাক্স</small><b>৳12,450.00</b></div>
+<div class="row"><span>বিক্রি — রহিম উদ্দিন</span><span class="plus">+৳1,000</span></div>
+<div class="row"><span>বাকি আদায়</span><span class="plus">+৳600</span></div>
+<div class="row"><span>সাপ্লায়ার পরিশোধ</span><span class="minus">−৳3,200</span></div>
+<div class="row"><span>করিমের বাকি</span><span class="due">৳400 বাকি</span></div>
+</div>
+</div></div>
+
+<section id="features"><div class="wrap">
+<h2>এক অ্যাপে পুরো দোকান</h2>
+<p class="sub">শুধু বাকির খাতা হিসেবেও ব্যবহার করতে পারবেন, আবার পুরো দোকানের হিসাবও রাখতে পারবেন — যেভাবে আপনার সুবিধা।</p>
+<div class="grid">
+<article class="card"><div class="icon i1" aria-hidden="true">📒</div><h3>ডিজিটাল খাতা</h3><p>কাস্টমার ও সাপ্লায়ারের পেলাম-দিলাম হিসাব, বাকি কত আছে এক নজরে। WhatsApp-এ বাকির reminder পাঠান।</p></article>
+<article class="card"><div class="icon i2" aria-hidden="true">🛒</div><h3>বিক্রি ও ক্রয়</h3><p>আংশিক পরিশোধ, বাকি, return — প্রতিটা টাকার হিসাব নির্ভুল। নগদ, bKash, Nagad, ব্যাংক — সব wallet আলাদা।</p></article>
+<article class="card"><div class="icon i3" aria-hidden="true">📦</div><h3>স্টক ও ইনভেন্টরি</h3><p>ক্রয়ে স্টক বাড়ে, বিক্রয়ে কমে। স্টক শেষ হওয়ার আগেই সতর্কবার্তা। নষ্ট পণ্যের হিসাবও থাকে।</p></article>
+<article class="card"><div class="icon i4" aria-hidden="true">📊</div><h3>রিপোর্ট ও এক্সপোর্ট</h3><p>দৈনিক-মাসিক বিক্রি, লাভ, দেনা-পাওনা। PDF ও Excel-এ report download করে রাখুন বা শেয়ার করুন।</p></article>
+<article class="card"><div class="icon i5" aria-hidden="true">📴</div><h3>ইন্টারনেট ছাড়াই</h3><p>Offline-first — net না থাকলেও সব কাজ সাথে সাথে হয়। Net এলেই হিসাব নিজে নিজে account-এ সেভ হয়।</p></article>
+<article class="card"><div class="icon i6" aria-hidden="true">☁️</div><h3>নিরাপদ ব্যাকআপ</h3><p>নিজের Google Drive-এ প্রতিদিন auto backup। ফোন হারালেও হিসাব হারাবে না, নতুন ফোনে ফিরিয়ে আনুন।</p></article>
+</div>
+</div></section>
+
+<section id="gold"><div class="wrap">
+<div class="gold-band">
+<div>
+<h2>Smart Lenden Gold</h2>
+<p>আপনার দোকানের ডিজিটাল পরিচয় আরও বিশ্বাসযোগ্য করুন।</p>
+</div>
+<ul>
+<li>Verified Merchant badge</li>
+<li>সব Magic Design বিজনেস কার্ড</li>
+<li>কার্ডে নিজের ছবি ও সোনালি border</li>
+<li>QR কার্ড স্ক্যান করলেই contact save</li>
+</ul>
+</div>
+</div></section>
+
+<section id="how"><div class="wrap">
+<h2>শুরু করা একদম সহজ</h2>
+<p class="sub">জটিল সেটআপ নেই — আজই হিসাব শুরু করুন।</p>
+<div class="steps">
+<div class="step"><h3>অ্যাকাউন্ট খুলুন</h3><p>Email বা Google দিয়ে এক মিনিটে sign up করুন, দোকানের নাম দিন।</p></div>
+<div class="step"><h3>কাস্টমার যোগ করুন</h3><p>নাম দিলেই হবে — বাকি, জমা, বিক্রি লিখতে শুরু করুন।</p></div>
+<div class="step"><h3>হিসাব নিজে মিলবে</h3><p>বাকি, ক্যাশ বাক্স, স্টক — সব হিসাব অ্যাপ নিজে মিলিয়ে রাখবে।</p></div>
+</div>
+</div></section>
+
+<section id="support"><div class="wrap">
+<div class="support">
+<h2>সাহায্য লাগবে?</h2>
+<p class="sub" style="margin:0 auto 22px">কোনো প্রশ্ন বা সমস্যা হলে আমাদের লিখুন — আমরা উত্তর দেবো।</p>
+<a class="btn btn-primary" href="mailto:smartlenden.support@gmail.com">smartlenden.support@gmail.com</a>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap foot">
+<div><strong>Smart Lenden — ডিজিটাল খাতা</strong><br>Bit Brains Tech Ltd.-এর একটি পণ্য · তৈরি করেছেন MD RAJU AHMED</div>
+<nav aria-label="ফুটার মেনু">
+<a href="/privacy-policy.html">Privacy Policy</a>
+<a href="/account-deletion.html">Account Deletion</a>
+<a href="mailto:smartlenden.support@gmail.com">Support</a>
+<a href="https://github.com/mrahmed17">GitHub</a>
+</nav>
+</div></footer>
+</body>
+</html>
