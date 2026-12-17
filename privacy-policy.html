@@ -88,7 +88,7 @@
     <div class="container">
         <h1>Privacy Policy</h1>
         <div class="meta-info">
-            <strong>Effective Date:</strong> December 11, 2026<br>
+            <strong>Effective Date:</strong> December 17, 2026<br>
             <strong>Application:</strong> Smart Lenden (<code>com.mrahmed.smart_lenden</code>)<br>
             <strong>Developer:</strong> MD RAJU AHMED
         </div>
@@ -113,19 +113,20 @@
             <li><strong>Inventory & Product Data:</strong> Product names, categories, purchase prices, sales prices, and stock counts.</li>
             <li><strong>Your Responsibility:</strong> Customer, supplier and staff information is entered by you. You are responsible for having the right or permission to store and process the personal information of those third parties in the App.</li>
             <li><strong>Gold / Premium Purchase Records:</strong> When you submit a Gold or message-package purchase request, we store the plan, amount, payment method, transaction ID (for example a bKash/Nagad TrxID) and the sender phone number you provide, so the purchase can be verified and activated. We never collect card or bank account credentials.</li>
-            <li><strong>Photos:</strong> Profile photos and photos you attach to transactions or your business may be stored and synchronized with your account data so they are available on your devices.</li>
+            <li><strong>Notes, Staff & Support Data:</strong> Notes you create, staff/manager names, roles and a salted hash of any staff PIN you set, and — if you contact support from the App — your support messages and the contact details you provide with them.</li>
+            <li><strong>Profile Photo:</strong> If you sign in with Google, your Google profile photo URL may be displayed in the App. The App does not require you to upload photos, and transaction photo attachments are not uploaded to our servers in the current version.</li>
         </ul>
 
         <h3>C. Device & Technical Identifiers</h3>
         <ul>
-            <li><strong>Device Registry Identifier:</strong> To show you the devices signed in to your account and to protect your account, we store a one-way hashed (SHA-256) form of your device's Android ID together with device model, manufacturer, platform, OS version and app version. The raw Android ID never leaves your device and is never stored on our servers. We do not collect IMEI or hardware serial numbers.</li>
-            <li><strong>Push Notifications:</strong> If you allow notifications, the App collects a Firebase Cloud Messaging (FCM) push notification token for your device, stored with your device registry record, solely to deliver notices and reminders. The token is removed when you log out or delete your account. You can turn notifications off at any time in your device settings.</li>
-            <li><strong>Camera:</strong> The camera is used only when you scan a product barcode. Barcode scanning happens on your device and camera images are not uploaded for that purpose.</li>
+            <li><strong>Device Registry Identifier:</strong> To show you the devices signed in to your account, apply your plan's device limit, and protect your account, we store a one-way hashed (SHA-256) form of your device's Android ID together with device model, manufacturer, platform, OS version and app version. The raw Android ID never leaves your device and is never stored on our servers. We do not collect IMEI or hardware serial numbers.</li>
+            <li><strong>Push Notifications:</strong> If you allow notifications, the App collects a Firebase Cloud Messaging (FCM) push notification token for your device, stored with your device registry record, solely to deliver notices and reminders. If notifications are allowed, your device is also subscribed to a general broadcast topic (<code>all_users</code>) used for app-wide notices; it is unsubscribed when you log out. The token is removed when you log out or delete your account. You can turn notifications off at any time in your device settings.</li>
+            <li><strong>Biometric App Lock:</strong> If you enable fingerprint/biometric unlock, verification happens entirely on your device through Android. The App never receives, stores, or transmits your biometric data.</li>
             <li><strong>Network Connectivity State:</strong> Checked locally via device APIs (WiFi / Cellular connectivity) to manage offline storage vs. cloud sync.</li>
         </ul>
 
         <div class="notice-box">
-            <strong>What We DO NOT Collect:</strong> Smart Lenden does NOT request or collect your GPS location, microphone recordings, address book contacts (we only store contacts you explicitly type into the app), or sensitive personal financial account numbers (such as bank credentials or credit card numbers).
+            <strong>What We DO NOT Collect:</strong> Smart Lenden does NOT request or collect your GPS location, microphone recordings, address book contacts (we only store customer/supplier details you explicitly type into the app), SMS messages or call logs (the App can only open your SMS/phone/WhatsApp app with a message you choose to send), or sensitive personal financial account numbers (such as bank credentials or credit card numbers). The current version contains no advertising SDK, no analytics SDK, and no crash-reporting SDK, and does not collect an advertising ID.
         </div>
 
         <h2>2. Data Storage Architecture: Local vs. Cloud Sync</h2>
@@ -133,6 +134,7 @@
         <ul>
             <li><strong>Local On-Device Storage:</strong> All customer, supplier, transaction, and inventory data is stored in a local SQLite database (<code>lenden.db</code>) on your device. This ensures full offline functionality.</li>
             <li><strong>Cloud Synchronization:</strong> When the device is online and you are logged in, your ledger transactions and customer balances are securely synchronized to your private document collection in Google Cloud Firestore (<code>users/{your_user_id}/...</code>), with a customer/supplier mirror in Firebase Realtime Database for synchronization. Only your authenticated account can access this cloud data.</li>
+            <li><strong>Optional Google Drive Backup (your own Drive):</strong> Only if you choose to connect it, the App backs up a JSON copy of your ledger/business data to the hidden app-data folder (<code>appDataFolder</code>) of <em>your own</em> Google Drive account, using the restricted <code>drive.appdata</code> permission. The App can only see backup files it created in that hidden folder — it cannot access your other Drive files. A first backup is taken when you connect; after that, a new backup may be taken when you open the App if the last one is more than 24 hours old, or whenever you tap backup now. Only the newest 3 backups are kept; older ones are deleted automatically. Turning Drive backup off revokes the App's Drive permission but does not delete backups already in your Drive. We, the developer, have no access to your Google Drive or to these backup files.</li>
         </ul>
 
         <h2>3. Third-Party Service Providers</h2>
@@ -143,20 +145,17 @@
             <li><strong>Google Cloud Firestore:</strong> Provides cloud database hosting and data synchronization.</li>
             <li><strong>Firebase Realtime Database:</strong> Mirrors customer/supplier records for synchronization between your devices.</li>
             <li><strong>Firebase Cloud Messaging (FCM):</strong> Delivers push notifications to your device if you allow notifications.</li>
-            <li><strong>Google Play Services:</strong> Required on Android for core system integration.</li>
+            <li><strong>Google Drive (optional, your own account):</strong> Stores your optional backup files in your Drive's hidden app-data folder, as described in Section 2, only after you connect it.</li>
+            <li><strong>Google Play Services / Google Fonts:</strong> Required on Android for core system integration; fonts may be downloaded from Google servers over HTTPS.</li>
         </ul>
-
-        <h3>Planned / Future Integrations</h3>
-        <ul>
-            <li><strong>Google AdMob:</strong> AdMob is <em>not</em> integrated in this release build. When ads are introduced in a future update, Google AdMob may collect device identifiers (such as the Google Advertising ID) and ad interaction data to display advertisements in accordance with Google's policies. Users will be notified upon such updates.</li>
-        </ul>
+        <p>Firebase and Google act as service providers (hosting, authentication, messaging, and — for Drive — storage in your own account) so the App can function. We do not sell, rent, or trade your personal or business data, and we do not share it for advertising. The current version shows no ads and contains no advertising, analytics, or crash-reporting SDK. If that ever changes, this policy and our Google Play Data safety declaration will be updated before such a version is released. Data leaves the App to other apps (for example WhatsApp or SMS) only when you yourself choose to share or send it.</p>
 
         <h2>4. Data Security</h2>
         <p>We protect your data through industry-standard practices:</p>
         <ul>
-            <li>Data transferred between your device and Firebase cloud servers is encrypted in transit using Transport Layer Security (TLS/HTTPS).</li>
+            <li>Data transferred between your device and Firebase/Google servers — including Google Drive backup uploads — is encrypted in transit using Transport Layer Security (TLS/HTTPS).</li>
             <li>Cloud database access is protected by Firebase Authentication and server-side security rules, ensuring that users can only read and write their own data.</li>
-            <li>We do not claim end-to-end encryption for cloud backups, but your data is protected under Google Cloud's enterprise-grade infrastructure security.</li>
+            <li>Your data is <strong>not end-to-end encrypted</strong>: synced data is stored in Firebase under Google Cloud's infrastructure security, and Drive backups are stored as plain JSON files inside your own Google account, protected by your Google account security. Keep your account passwords safe and enable two-step verification on your Google account.</li>
             <li>We do not sell, rent, or trade your personal or business financial data to any third party.</li>
         </ul>
 
@@ -180,6 +179,7 @@
             </li>
             <li><strong>Data Erased Upon Deletion:</strong> In-app deletion immediately and permanently deletes your Firebase Auth account, your Firestore data tree (profile, businesses, customers, suppliers, transactions, inventory, device registry), your Realtime Database mirror, your phone-number index entry and your central Gold/purchase records.</li>
             <li><strong>What May Be Retained:</strong> Support tickets and administrative audit-log entries may be retained for support, security and legal purposes. Copies of your data stored locally on other devices signed in to the account remain on those devices until the App data is cleared or the App is uninstalled there.</li>
+            <li><strong>Google Drive Backups Are Yours:</strong> Deleting your Smart Lenden account does <strong>not</strong> delete backup files in your own Google Drive, because they belong to your Google account and we have no access to them. To remove them, delete the App's hidden app data from your Google Drive settings (Drive → Settings → Manage apps → Smart Lenden → Delete hidden app data), or disconnect Drive backup in the App before deleting your account and then remove the hidden app data in Drive.</li>
         </ul>
 
         <h2>6. Children's Privacy</h2>

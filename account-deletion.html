@@ -102,9 +102,9 @@
 <body>
     <div class="container">
         <h1>Account & Data Deletion Request</h1>
-        <div class="effective-date">Effective Date: <strong>December 11, 2026</strong> | App: <strong>Smart Lenden</strong> (Package: <code>com.mrahmed.smart_lenden</code>) | Developer: <strong>MD RAJU AHMED</strong></div>
+        <div class="effective-date">Effective Date: <strong>December 17, 2026</strong> | App: <strong>Smart Lenden</strong> (Package: <code>com.mrahmed.smart_lenden</code>) | Developer: <strong>MD RAJU AHMED</strong></div>
 
-        <p>In compliance with Google Play Store policies and our commitment to user privacy, users of <strong>Smart Lenden</strong> have full control over their personal and business data. You can delete your account and all associated cloud data at any time.</p>
+        <p>In compliance with Google Play Store policies and our commitment to user privacy, users of <strong>Smart Lenden</strong> have full control over their personal and business data. You can delete your account and all associated Smart Lenden cloud data at any time. Optional backups in your own Google Drive are separate and are explained below.</p>
 
         <div class="notice-box">
             <strong>Warning:</strong> Deleting your account is permanent and irreversible. All cloud-synced financial records, customer details, and transaction history associated with your account will be permanently erased.
@@ -140,7 +140,7 @@
         <ul>
             <li><strong>Authentication Records:</strong> Your Firebase Auth profile, user UID, display name, email, and authentication tokens.</li>
             <li><strong>Cloud Ledger & Business Data:</strong> All businesses, customer records, supplier lists, transaction history, categories, products, and inventory records stored under your User ID in Google Cloud Firestore, plus the customer/supplier mirror in Firebase Realtime Database.</li>
-            <li><strong>Phone Index & Device Registry:</strong> Your phone-number index entry and the hashed device identifiers registered to your account.</li>
+            <li><strong>Phone Index & Device Registry:</strong> Your phone-number index entry, the hashed device identifiers registered to your account, and any Firebase Cloud Messaging (FCM) push token stored with them.</li>
             <li><strong>Gold / Purchase Records:</strong> Your central Gold and message-package purchase records, including plan, amount, payment method, transaction ID and sender phone number.</li>
         </ul>
 
@@ -149,6 +149,7 @@
             <li><strong>Cloud Data Retention:</strong> Zero days once deletion is executed. No personal financial or account data is retained on our cloud servers, except support tickets and administrative audit-log entries, which may be retained for support, security and legal purposes.</li>
             <li><strong>Other Devices:</strong> Copies of your data stored locally on other devices signed in to the account remain on those devices until the App data is cleared or the App is uninstalled there.</li>
             <li><strong>Local Device Data:</strong> Data cached locally on your device in SQLite (`lenden.db`) remains on your physical device until you clear the app cache/data or uninstall the app.</li>
+            <li><strong>Google Drive Backups (not deleted by us):</strong> If you connected optional Google Drive backup, the backup files (newest 3) sit in the hidden app-data folder of <em>your own</em> Google Drive. Account deletion does not delete them and we have no access to your Drive. To remove them yourself: Google Drive → Settings → Manage apps → Smart Lenden → Delete hidden app data.</li>
             <li><strong>Processing Timeline:</strong> In-app deletions take effect immediately. Web/Email requests are processed within <strong>30 days</strong> of receiving and verifying the request.</li>
         </ul>
 
