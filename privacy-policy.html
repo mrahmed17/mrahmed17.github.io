@@ -88,7 +88,7 @@
     <div class="container">
         <h1>Privacy Policy</h1>
         <div class="meta-info">
-            <strong>Effective Date:</strong> December 17, 2026<br>
+            <strong>Effective Date:</strong> December 29, 2026<br>
             <strong>Application:</strong> Smart Lenden (<code>com.mrahmed.smart_lenden</code>)<br>
             <strong>Developer:</strong> MD RAJU AHMED
         </div>
@@ -122,11 +122,12 @@
             <li><strong>Device Registry Identifier:</strong> To show you the devices signed in to your account, apply your plan's device limit, and protect your account, we store a one-way hashed (SHA-256) form of your device's Android ID together with device model, manufacturer, platform, OS version and app version. The raw Android ID never leaves your device and is never stored on our servers. We do not collect IMEI or hardware serial numbers.</li>
             <li><strong>Push Notifications:</strong> If you allow notifications, the App collects a Firebase Cloud Messaging (FCM) push notification token for your device, stored with your device registry record, solely to deliver notices and reminders. If notifications are allowed, your device is also subscribed to a general broadcast topic (<code>all_users</code>) used for app-wide notices; it is unsubscribed when you log out. The token is removed when you log out or delete your account. You can turn notifications off at any time in your device settings.</li>
             <li><strong>Biometric App Lock:</strong> If you enable fingerprint/biometric unlock, verification happens entirely on your device through Android. The App never receives, stores, or transmits your biometric data.</li>
+            <li><strong>Advertising ID:</strong> The App shows banner and rewarded ads served by Google AdMob. For ad delivery, frequency capping, fraud prevention and measurement, the Google Mobile Ads SDK collects and shares with Google your device Advertising ID, IP address, device/app information and ad interaction data. We do not share your ledger, customer, supplier or transaction data with Google for advertising. You can reset or delete your Advertising ID, or opt out of ad personalization, in your Android settings (Settings &rarr; Privacy &rarr; Ads).</li>
             <li><strong>Network Connectivity State:</strong> Checked locally via device APIs (WiFi / Cellular connectivity) to manage offline storage vs. cloud sync.</li>
         </ul>
 
         <div class="notice-box">
-            <strong>What We DO NOT Collect:</strong> Smart Lenden does NOT request or collect your GPS location, microphone recordings, address book contacts (we only store customer/supplier details you explicitly type into the app), SMS messages or call logs (the App can only open your SMS/phone/WhatsApp app with a message you choose to send), or sensitive personal financial account numbers (such as bank credentials or credit card numbers). The current version contains no advertising SDK, no analytics SDK, and no crash-reporting SDK, and does not collect an advertising ID.
+            <strong>What We DO NOT Collect:</strong> Smart Lenden does NOT request or collect your GPS location, microphone recordings, address book contacts (we only store customer/supplier details you explicitly type into the app), SMS messages or call logs (the App can only open your SMS/phone/WhatsApp app with a message you choose to send), or sensitive personal financial account numbers (such as bank credentials or credit card numbers). The App contains no analytics SDK and no crash-reporting SDK. It does show ads through Google AdMob, as described in Section 3, which uses your device Advertising ID.
         </div>
 
         <h2>2. Data Storage Architecture: Local vs. Cloud Sync</h2>
@@ -146,9 +147,10 @@
             <li><strong>Firebase Realtime Database:</strong> Mirrors customer/supplier records for synchronization between your devices.</li>
             <li><strong>Firebase Cloud Messaging (FCM):</strong> Delivers push notifications to your device if you allow notifications.</li>
             <li><strong>Google Drive (optional, your own account):</strong> Stores your optional backup files in your Drive's hidden app-data folder, as described in Section 2, only after you connect it.</li>
+            <li><strong>Google AdMob (Google Mobile Ads SDK):</strong> Serves banner and rewarded ads in the App. Google may collect and use your Advertising ID, IP address, device/app information and ad interaction data to deliver, cap, measure and personalize ads, under Google's own privacy policy. (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">How Google uses information from apps that use its services</a>)</li>
             <li><strong>Google Play Services / Google Fonts:</strong> Required on Android for core system integration; fonts may be downloaded from Google servers over HTTPS.</li>
         </ul>
-        <p>Firebase and Google act as service providers (hosting, authentication, messaging, and — for Drive — storage in your own account) so the App can function. We do not sell, rent, or trade your personal or business data, and we do not share it for advertising. The current version shows no ads and contains no advertising, analytics, or crash-reporting SDK. If that ever changes, this policy and our Google Play Data safety declaration will be updated before such a version is released. Data leaves the App to other apps (for example WhatsApp or SMS) only when you yourself choose to share or send it.</p>
+        <p>Firebase and Google act as service providers (hosting, authentication, messaging, and — for Drive — storage in your own account) so the App can function. We do not sell, rent, or trade your personal or business data. Your ledger, customer, supplier and transaction data is never shared for advertising; the only data shared with Google for ads is the device/ad data collected by the AdMob SDK described above. The App contains no analytics or crash-reporting SDK. Data leaves the App to other apps (for example WhatsApp or SMS) only when you yourself choose to share or send it.</p>
 
         <h2>4. Data Security</h2>
         <p>We protect your data through industry-standard practices:</p>
